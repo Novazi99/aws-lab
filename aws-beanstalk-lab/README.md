@@ -27,7 +27,7 @@ Sebelum menyentuh Terraform, pastikan tool dasar ini sudah terpasang di komputer
 ### B. Persiapan Git
 Pastikan Git sudah terinstall, lalu clone repositori ini:
 ```powershell
-git clone https://github.com/Alfi-99/terraform-gb-deplyoment.git
+git clone https://github.com/Novazi99/aws-lab.git
 cd terraform-gb-deplyoment
 ```
 
