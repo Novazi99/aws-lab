@@ -7,7 +7,12 @@ Dokumen ini memetakan seluruh infrastruktur yang didefinisikan pada direktori `a
 ## 1. Diagram Arsitektur Sistem
 
 ### A. Arsitektur Jaringan, Compute, Storage & Database
+> **Diagram Arsitektur:** 
 
+![Arsitektur AWS - Koperasi Merah Putih](./arsitektur-aws-koperasi.png).
+
+
+> **Flow Arsitektur:** 
 ```mermaid
 flowchart TB
     User(["Pengguna / Browser"])
